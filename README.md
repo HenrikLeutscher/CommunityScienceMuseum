@@ -1,4 +1,4 @@
-# SemesterProject1
+# Community Science Museum
  
 ![Project Teaser](https://i.imgur.com/0Aj2X1R.png)
 
